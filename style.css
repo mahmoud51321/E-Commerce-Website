@@ -1,0 +1,290 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: aliceblue;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.nav {
+    background-color: rgb(235, 229, 223);
+    border-radius: 8px;
+    min-height: 10vh;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.Commerce {
+    color: rgb(20, 168, 20) !important;
+    font-weight: bold;
+}
+
+.navbar-brand.Commerce {
+    margin-left: 20px;
+}
+
+.navbar-nav {
+    gap: 25px;
+}
+
+.nav-link {
+    color: black !important;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: rgb(20, 168, 20) !important;
+    transform: translateY(-3px);
+}
+
+.nav-link i {
+    color: black;
+    margin-right: 3px;
+}
+
+.nav-link:hover i {
+    color: rgb(20, 168, 20);
+}
+
+
+/* =========================
+   CART
+========================= */
+
+.cart {
+    padding: 7px 15px;
+    background-color: #00c853;
+    color: white;
+    border-radius: 15px;
+    border: none;
+    transition: 0.3s;
+}
+
+.cart span {
+    color: white;
+}
+
+.cart:hover {
+    background-color: transparent;
+    border: 1px solid #2e7d32;
+    color: green;
+    cursor: pointer;
+}
+
+.cart:hover span,
+.cart:hover i {
+    color: green;
+}
+
+
+/* =========================
+   PRODUCTS
+========================= */
+
+.sec1 {
+    width: 95%;
+    margin: 40px auto;
+}
+
+.pro1 {
+    border: 1px solid rgb(140, 221, 140);
+    background-color: white;
+    transition: 0.3s;
+    text-align: center;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(46, 125, 50, 0.2);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pro1:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(30, 229, 136, 0.6);
+}
+
+
+/* =========================
+   PRODUCT IMAGES
+========================= */
+
+.product-img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.bag3 {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   PRODUCT TEXT
+========================= */
+
+.mar {
+    margin: 10px 0;
+}
+
+.mar h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.mar p {
+    font-size: 15px;
+    line-height: 1.6;
+    min-height: 72px;
+}
+
+
+/* =========================
+   ADD PRODUCT BUTTON
+========================= */
+
+.add1 {
+    width: 100%;
+    max-width: 280px;
+
+    padding: 8px 20px;
+
+    border-radius: 20px;
+    background-color: #00c853;
+    color: white;
+
+    transition: 0.3s;
+    border: 1px solid #00c853;
+}
+
+.add1:hover {
+    background-color: transparent;
+    border: 1px solid #2e7d32;
+    color: #2e7d32;
+    cursor: pointer;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        gap: 5px;
+        margin-top: 15px;
+    }
+
+    .cart {
+        margin: 10px 0 15px;
+    }
+
+    .navbar-brand.Commerce {
+        margin-left: 0;
+    }
+
+    .sec1 {
+        width: 94%;
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 575px) {
+
+    .nav {
+        border-radius: 0 0 10px 10px;
+    }
+
+    .navbar-brand.Commerce {
+        font-size: 22px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .nav-link {
+        padding: 10px !important;
+    }
+
+    .cart {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .sec1 {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .pro1 {
+        padding: 15px;
+    }
+
+    .product-img,
+    .bag3 {
+        height: 210px;
+    }
+
+    .mar h2 {
+        font-size: 20px;
+    }
+
+    .mar p {
+        font-size: 14px;
+        min-height: auto;
+    }
+
+    .add1 {
+        max-width: 100%;
+    }
+
+}
+
+
+/* =========================
+   VERY SMALL SCREENS
+========================= */
+
+@media (max-width: 350px) {
+
+    .navbar-brand.Commerce {
+        font-size: 19px;
+    }
+
+    .product-img,
+    .bag3 {
+        height: 180px;
+    }
+
+    .mar h2 {
+        font-size: 18px;
+    }
+
+}
