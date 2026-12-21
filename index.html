@@ -96,16 +96,55 @@
 
                 </ul>
 
-                <button class="cart">
-                    <i class="fa-solid fa-cart-plus"></i>
-                    <span>View Cart</span>
-                </button>
-
             </div>
+
+            <!-- Cart button sits outside the collapse so it is
+                 reachable on mobile without opening the menu -->
+            <button class="cart" id="cartBtn" type="button" aria-label="Open cart">
+                <i class="fa-solid fa-cart-plus"></i>
+                <span>View Cart</span>
+                <span class="cart-count is-empty" id="cartCount">0</span>
+            </button>
 
         </div>
 
     </nav>
+
+
+    <!-- FILTERS -->
+    <div class="filter-bar" role="group" aria-label="Filter products by category">
+
+        <button class="filter-btn active" type="button" data-filter="all">
+            All
+        </button>
+
+        <button class="filter-btn" type="button" data-filter="T-shirts">
+            T-shirts
+        </button>
+
+        <button class="filter-btn" type="button" data-filter="Bags">
+            Bags
+        </button>
+
+        <button class="filter-btn" type="button" data-filter="Jackets">
+            Jackets
+        </button>
+
+        <button class="filter-btn" type="button" data-filter="Rings">
+            Rings
+        </button>
+
+        <button class="filter-btn" type="button" data-filter="Screens">
+            Screens
+        </button>
+
+        <button class="filter-btn" type="button" data-filter="Phones">
+            Phones
+        </button>
+
+    </div>
+
+    <p class="result-info" id="resultInfo"></p>
 
 
     <!-- PRODUCTS -->
@@ -114,17 +153,24 @@
 
         <div class="row g-4">
 
-
             <!-- T-SHIRTS -->
 
-            <div class="col-12 col-sm-6 col-lg-4" id="T-shirt">
 
-                <div class="pro1 h-100">
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="T-shirts" id="T-shirt">
+
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="tshirt-1"
+                    data-name="Winter Hoodie"
+                    data-category="T-shirts"
+                    data-price="100"
+                >
 
                     <img
                         class="product-img"
                         src="image/tshite1.webp"
                         alt="T-shirt"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -132,11 +178,10 @@
                         <h2>Price: 100 $</h2>
 
                         <p>
-                            Product type: Men's and women's winter hoodie,
-                            versatile and unisex. Product description: Features.
+                            Product type: Men's and women's winter hoodie, versatile and unisex. Product description: Features.
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="tshirt-1">
                             Add Product
                         </button>
 
@@ -146,15 +191,21 @@
 
             </div>
 
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="T-shirts">
 
-            <div class="col-12 col-sm-6 col-lg-4">
-
-                <div class="pro1 h-100">
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="tshirt-2"
+                    data-name="Cotton Lion Hoodie"
+                    data-category="T-shirts"
+                    data-price="200"
+                >
 
                     <img
                         class="product-img"
                         src="image/tshirt2.webp"
                         alt="T-shirt"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -162,11 +213,10 @@
                         <h2>Price: 200 $</h2>
 
                         <p>
-                            Buy a comfortable cotton lion-themed hoodie online
-                            from a diverse and perfect selection for you - Run
+                            Buy a comfortable cotton lion-themed hoodie online from a diverse and perfect selection for you - Run
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="tshirt-2">
                             Add Product
                         </button>
 
@@ -176,15 +226,21 @@
 
             </div>
 
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="T-shirts">
 
-            <div class="col-12 col-sm-6 col-lg-4">
-
-                <div class="pro1 h-100">
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="tshirt-3"
+                    data-name="Streetwear Hoodie"
+                    data-category="T-shirts"
+                    data-price="90"
+                >
 
                     <img
                         class="product-img"
                         src="image/tshirt3.jpg"
                         alt="T-shirt"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -192,11 +248,10 @@
                         <h2>Price: 90 $</h2>
 
                         <p>
-                            Men's hoodie, streetwear, hip hop, solid color,
-                            brand name, high quality, Fall 2026.
+                            Men's hoodie, streetwear, hip hop, solid color, brand name, high quality, Fall 2026.
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="tshirt-3">
                             Add Product
                         </button>
 
@@ -206,17 +261,24 @@
 
             </div>
 
-
             <!-- BAGS -->
 
-            <div class="col-12 col-sm-6 col-lg-4" id="Bags">
 
-                <div class="pro1 h-100">
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Bags" id="Bags">
+
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="bag-1"
+                    data-name="Foldsack Backpack"
+                    data-category="Bags"
+                    data-price="85"
+                >
 
                     <img
                         class="product-img"
                         src="image/bag1.webp"
                         alt="Bag"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -224,11 +286,10 @@
                         <h2>Price: 85 $</h2>
 
                         <p>
-                            Fjallraven - Foldsack No. 1 Backpack,
-                            Fits 15 Laptops
+                            Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="bag-1">
                             Add Product
                         </button>
 
@@ -238,15 +299,21 @@
 
             </div>
 
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Bags">
 
-            <div class="col-12 col-sm-6 col-lg-4">
-
-                <div class="pro1 h-100">
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="bag-2"
+                    data-name="Sara Shoulder Bag"
+                    data-category="Bags"
+                    data-price="70"
+                >
 
                     <img
                         class="product-img"
                         src="image/bag2.webp"
                         alt="Bag"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -254,11 +321,10 @@
                         <h2>Price: 70 $</h2>
 
                         <p>
-                            Shoulder bag Sara - DRAKENSBERG Shoulder bag
-                            Sara - DRAKENSBERG
+                            Shoulder bag Sara - DRAKENSBERG Shoulder bag Sara - DRAKENSBERG
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="bag-2">
                             Add Product
                         </button>
 
@@ -268,15 +334,21 @@
 
             </div>
 
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Bags">
 
-            <div class="col-12 col-sm-6 col-lg-4">
-
-                <div class="pro1 h-100">
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="bag-3"
+                    data-name="Ladies Handbag"
+                    data-category="Bags"
+                    data-price="90"
+                >
 
                     <img
                         class="product-img bag3"
                         src="image/bag3.jpg"
                         alt="Bag"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -287,7 +359,7 @@
                             Womens Purses and Handbags Shoulder Bags Ladies Egypt
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="bag-3">
                             Add Product
                         </button>
 
@@ -297,17 +369,24 @@
 
             </div>
 
-
             <!-- JACKETS -->
 
-            <div class="col-12 col-sm-6 col-lg-4" id="Jacket">
 
-                <div class="pro1 h-100">
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Jackets" id="Jacket">
+
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="jacket-1"
+                    data-name="Bomber Jacket"
+                    data-category="Jackets"
+                    data-price="210"
+                >
 
                     <img
                         class="product-img"
                         src="image/jac1.jpg"
                         alt="Jacket"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -315,11 +394,10 @@
                         <h2>Price: 210 $</h2>
 
                         <p>
-                            TACVASEN Bomber Jacket Men Black Jacket for Men
-                            Zip Up Men's Jackets for Spring And Fall
+                            TACVASEN Bomber Jacket Men Black Jacket for Men Zip Up Men's Jackets for Spring And Fall
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="jacket-1">
                             Add Product
                         </button>
 
@@ -329,15 +407,21 @@
 
             </div>
 
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Jackets">
 
-            <div class="col-12 col-sm-6 col-lg-4">
-
-                <div class="pro1 h-100">
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="jacket-2"
+                    data-name="Winter Bomber Jacket"
+                    data-category="Jackets"
+                    data-price="200"
+                >
 
                     <img
                         class="product-img"
                         src="image/jac2.jpg"
                         alt="Jacket"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -345,11 +429,10 @@
                         <h2>Price: 200 $</h2>
 
                         <p>
-                            TACVASEN Mens Winter Bomber Jacket Thick Lining,
-                            Windproof Retro Pilot
+                            TACVASEN Mens Winter Bomber Jacket Thick Lining, Windproof Retro Pilot
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="jacket-2">
                             Add Product
                         </button>
 
@@ -359,15 +442,21 @@
 
             </div>
 
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Jackets">
 
-            <div class="col-12 col-sm-6 col-lg-4">
-
-                <div class="pro1 h-100">
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="jacket-3"
+                    data-name="Leather Biker Jacket"
+                    data-category="Jackets"
+                    data-price="250"
+                >
 
                     <img
                         class="product-img"
                         src="image/jac3.webp"
                         alt="Jacket"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -375,11 +464,10 @@
                         <h2>Price: 250 $</h2>
 
                         <p>
-                            DSQUARED2 Leather Biker Jacket | Black |
-                            FARFETCH
+                            DSQUARED2 Leather Biker Jacket | Black | FARFETCH
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="jacket-3">
                             Add Product
                         </button>
 
@@ -389,17 +477,24 @@
 
             </div>
 
-
             <!-- RINGS -->
 
-            <div class="col-12 col-sm-6 col-lg-4" id="Rings">
 
-                <div class="pro1 h-100">
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Rings" id="Rings">
+
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="ring-1"
+                    data-name="Bella Engagement Ring"
+                    data-category="Rings"
+                    data-price="1000"
+                >
 
                     <img
                         class="product-img"
                         src="image/ring1.jpeg"
                         alt="Ring"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -407,11 +502,10 @@
                         <h2>Price: 1000 $</h2>
 
                         <p>
-                            Beautiful Unique Engagement Ring |
-                            Bella Ring | Sylvie Jewelry
+                            Beautiful Unique Engagement Ring | Bella Ring | Sylvie Jewelry
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="ring-1">
                             Add Product
                         </button>
 
@@ -421,15 +515,21 @@
 
             </div>
 
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Rings">
 
-            <div class="col-12 col-sm-6 col-lg-4">
-
-                <div class="pro1 h-100">
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="ring-2"
+                    data-name="Bella Ring Gold"
+                    data-category="Rings"
+                    data-price="3000"
+                >
 
                     <img
                         class="product-img"
                         src="image/ring2.webp"
                         alt="Ring"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -437,11 +537,10 @@
                         <h2>Price: 3000 $</h2>
 
                         <p>
-                            Beautiful Unique Engagement Ring |
-                            Bella Ring | Sylvie Jewelry
+                            Beautiful Unique Engagement Ring | Bella Ring | Sylvie Jewelry
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="ring-2">
                             Add Product
                         </button>
 
@@ -451,15 +550,21 @@
 
             </div>
 
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Rings">
 
-            <div class="col-12 col-sm-6 col-lg-4">
-
-                <div class="pro1 h-100">
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="ring-3"
+                    data-name="GLAMIRA Engagement Ring"
+                    data-category="Rings"
+                    data-price="2000"
+                >
 
                     <img
                         class="product-img"
                         src="image/ring3.jpeg"
                         alt="Ring"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -467,11 +572,10 @@
                         <h2>Price: 2000 $</h2>
 
                         <p>
-                            Buy Engagement Rings - Unique Engagement Rings
-                            | GLAMIRA
+                            Buy Engagement Rings - Unique Engagement Rings | GLAMIRA
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="ring-3">
                             Add Product
                         </button>
 
@@ -481,17 +585,24 @@
 
             </div>
 
+            <!-- SCREENS -->
 
-            <!-- SCREEN -->
 
-            <div class="col-12 col-sm-6 col-lg-4" id="Screen">
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Screens" id="Screen">
 
-                <div class="pro1 h-100">
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="screen-1"
+                    data-name="Anti-Glare Screen Protector"
+                    data-category="Screens"
+                    data-price="500"
+                >
 
                     <img
                         class="product-img"
                         src="image/screen1.jpg"
                         alt="Screen"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -499,11 +610,10 @@
                         <h2>Price: 500 $</h2>
 
                         <p>
-                            32-75 Inch Anti Glare TV Screen Protector
-                            with Anti Barbados
+                            32-75 Inch Anti Glare TV Screen Protector with Anti Barbados
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="screen-1">
                             Add Product
                         </button>
 
@@ -513,15 +623,21 @@
 
             </div>
 
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Screens">
 
-            <div class="col-12 col-sm-6 col-lg-4">
-
-                <div class="pro1 h-100">
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="screen-2"
+                    data-name="LCD Advertising Display"
+                    data-category="Screens"
+                    data-price="700"
+                >
 
                     <img
                         class="product-img"
                         src="image/screen2.webp"
                         alt="Screen"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -529,11 +645,10 @@
                         <h2>Price: 700 $</h2>
 
                         <p>
-                            Good price LCD advertising display screens
-                            suppliers in China
+                            Good price LCD advertising display screens suppliers in China
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="screen-2">
                             Add Product
                         </button>
 
@@ -543,15 +658,21 @@
 
             </div>
 
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Screens">
 
-            <div class="col-12 col-sm-6 col-lg-4">
-
-                <div class="pro1 h-100">
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="screen-3"
+                    data-name="49-inch Curved Gaming Monitor"
+                    data-category="Screens"
+                    data-price="900"
+                >
 
                     <img
                         class="product-img"
                         src="image/screen3.avif"
                         alt="Screen"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -559,11 +680,10 @@
                         <h2>Price: 900 $</h2>
 
                         <p>
-                            49-inch Curved Gaming Monitor with 240Hz
-                            Refresh Rate | LG UAE
+                            49-inch Curved Gaming Monitor with 240Hz Refresh Rate | LG UAE
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="screen-3">
                             Add Product
                         </button>
 
@@ -573,17 +693,24 @@
 
             </div>
 
-
             <!-- PHONES -->
 
-            <div class="col-12 col-sm-6 col-lg-4" id="phone">
 
-                <div class="pro1 h-100">
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Phones" id="phone">
+
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="phone-1"
+                    data-name="Imported Smartphone"
+                    data-category="Phones"
+                    data-price="1000"
+                >
 
                     <img
                         class="product-img"
                         src="image/ph1.avif"
                         alt="Phone"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -591,11 +718,10 @@
                         <h2>Price: 1000 $</h2>
 
                         <p>
-                            Cell Phones China Trade, Buy China Direct
-                            From Cell Phones Factories at Alibaba.
+                            Cell Phones China Trade, Buy China Direct From Cell Phones Factories at Alibaba.
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="phone-1">
                             Add Product
                         </button>
 
@@ -605,15 +731,21 @@
 
             </div>
 
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Phones">
 
-            <div class="col-12 col-sm-6 col-lg-4">
-
-                <div class="pro1 h-100">
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="phone-2"
+                    data-name="2024 5G Waterproof Phone"
+                    data-category="Phones"
+                    data-price="3000"
+                >
 
                     <img
                         class="product-img"
                         src="image/ph2.avif"
                         alt="Phone"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -621,11 +753,10 @@
                         <h2>Price: 3000 $</h2>
 
                         <p>
-                            New Arrival Phone Mobile - 2024 5G
-                            Waterproof Smartphone
+                            New Arrival Phone Mobile - 2024 5G Waterproof Smartphone
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="phone-2">
                             Add Product
                         </button>
 
@@ -635,15 +766,21 @@
 
             </div>
 
+            <div class="col-12 col-sm-6 col-lg-4 product-col" data-category="Phones">
 
-            <div class="col-12 col-sm-6 col-lg-4">
-
-                <div class="pro1 h-100">
+                <div
+                    class="pro1 h-100 product-card"
+                    data-id="phone-3"
+                    data-name="iPhone 16 Pro Max"
+                    data-category="Phones"
+                    data-price="2500"
+                >
 
                     <img
                         class="product-img"
                         src="image/ph3.jpg"
                         alt="Phone"
+                        loading="lazy"
                     >
 
                     <div class="mar">
@@ -651,11 +788,10 @@
                         <h2>Price: 2500 $</h2>
 
                         <p>
-                            iPhone 16 Pro Max Titanium Desert 5G -
-                            Fast call
+                            iPhone 16 Pro Max Titanium Desert 5G - Fast call
                         </p>
 
-                        <button class="add1">
+                        <button class="add1 add-to-cart" type="button" data-id="phone-3">
                             Add Product
                         </button>
 
@@ -667,15 +803,135 @@
 
         </div>
 
+        <p class="products-empty" id="productsEmpty" hidden>
+            No products in this category yet.
+        </p>
+
     </section>
 
 </header>
+
+
+<!-- CART DRAWER -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside
+    class="cart-drawer"
+    id="cartDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cartTitle"
+    aria-hidden="true"
+>
+
+    <div class="cart-head">
+
+        <h3 id="cartTitle">Your Cart</h3>
+
+        <button class="cart-close" id="cartClose" type="button" aria-label="Close cart">
+            &times;
+        </button>
+
+    </div>
+
+
+    <!-- STEP 1: ITEMS -->
+    <div class="cart-step" id="cartStepItems">
+
+        <ul class="cart-items" id="cartItems"></ul>
+
+        <p class="cart-empty" id="cartEmpty" hidden>
+            Your cart is empty. Add a product to get started.
+        </p>
+
+        <div class="cart-foot">
+
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">$0</strong>
+            </div>
+
+            <button class="add1" id="toCheckoutBtn" type="button">
+                Checkout
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- STEP 2: DELIVERY DETAILS -->
+    <form class="cart-step" id="checkoutForm" novalidate hidden>
+
+        <h4>Delivery details</h4>
+
+        <label for="buyerName">Full name</label>
+        <input id="buyerName" name="name" type="text" autocomplete="name" placeholder="Your name">
+
+        <label for="buyerAddress">Address</label>
+        <textarea
+            id="buyerAddress"
+            name="address"
+            rows="3"
+            autocomplete="street-address"
+            placeholder="Street, city, postal code"
+        ></textarea>
+
+        <p class="form-error" id="formError" hidden></p>
+
+        <div class="cart-foot">
+
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotalCheckout">$0</strong>
+            </div>
+
+            <button class="add1" type="submit">
+                Place order
+            </button>
+
+        </div>
+
+        <button class="cart-link" id="backToCart" type="button">
+            Back to cart
+        </button>
+
+    </form>
+
+
+    <!-- STEP 3: CONFIRMATION -->
+    <div class="cart-step" id="orderConfirmation" hidden>
+
+        <div class="confirm-icon" aria-hidden="true">&check;</div>
+
+        <h4>Order confirmed</h4>
+
+        <p class="confirm-line" id="confirmOrderNo"></p>
+        <p class="confirm-line" id="confirmSummary"></p>
+        <p class="confirm-line" id="confirmAddress"></p>
+
+        <p class="confirm-note">
+            This is a demo store: no payment was taken and nothing will be shipped.
+        </p>
+
+        <button class="add1" id="continueShopping" type="button">
+            Continue shopping
+        </button>
+
+    </div>
+
+</aside>
+
+<div class="toast-note" id="toastNote" role="status" aria-live="polite"></div>
 
 
 <!-- Bootstrap JS -->
 <script
     src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
 </script>
+
+<!-- Store script -->
+<script src="app.js"></script>
 
 </body>
 </html>
